@@ -1,0 +1,25 @@
+# Build files
+build/
+cmake-build-*/
+.cache/
+
+# Compiled files
+*.o
+*.a
+*.dll
+*.exe
+
+# IDE files
+.vscode/
+.idea/
+*.user
+
+# Local database
+database/*.db
+database/*.db-journal
+database/*.db-shm
+database/*.db-wal
+
+# OS files
+.DS_Store
+Thumbs.db
